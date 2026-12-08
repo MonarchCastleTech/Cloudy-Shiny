@@ -7560,3 +7560,4 @@ timestamp,cnn_status,crypto_status,vix_status,cnn_latency_ms,crypto_latency_ms,v
 2026-12-08T08:12:09.562186+00:00,live,live,live,323.9,57.1,131.0,no,
 2026-12-08T20:28:02.500331+00:00,live,live,live,403.5,269.7,340.4,no,
 2026-12-08T21:18:05.086711+00:00,live,live,live,385.6,90.3,157.4,no,
+2026-12-08T21:41:26.317524+00:00,live,live,live,408.9,254.8,252.0,no,
