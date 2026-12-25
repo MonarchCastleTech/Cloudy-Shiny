@@ -142,7 +142,7 @@
     .breadth{background:var(--card);border:1px solid var(--border);border-radius:6px;padding:10px}
     .b-title{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin-bottom:8px}
     .bar{display:flex;height:14px;border:1px solid var(--border);border-radius:3px;overflow:hidden;margin-bottom:8px}
-    .bull{background:rgba(63,185,80,.8);width:33.3%}.neu{background:rgba(210,153,34,.7);width:33.3%}.bear{background:rgba(248,81,73,.8);width:33.3%}
+    .bull{background:rgba(63,185,80,.8);width:33.3%}.neu{background:rgba(210,153,34,.7);width:41.7%}.bear{background:rgba(248,81,73,.8);width:25.0%}
     .b-meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;font:10px "IBM Plex Mono",ui-monospace,monospace;color:var(--muted)}
     .b-meta span{display:block;font-size:16px;font-weight:700;margin-top:3px}
     .signals,.feed{display:grid;gap:8px}
@@ -222,9 +222,9 @@
   <span class="tape-score">40</span>
 </div>
 
-<div class="tape-item bearish">
+<div class="tape-item neutral">
   <span class="tape-ticker">000001.SS</span>
-  <span class="tape-score">37</span>
+  <span class="tape-score">40</span>
 </div>
 
 <div class="tape-item bearish">
@@ -283,9 +283,9 @@
   <span class="tape-score">40</span>
 </div>
 
-<div class="tape-item bearish">
+<div class="tape-item neutral">
   <span class="tape-ticker">000001.SS</span>
-  <span class="tape-score">37</span>
+  <span class="tape-score">40</span>
 </div>
 
 <div class="tape-item bearish">
@@ -348,8 +348,8 @@
             <line class="gl" x1="0" y1="20" x2="200" y2="20"></line>
             <line class="gl" x1="0" y1="40" x2="200" y2="40"></line>
             <line class="gl" x1="0" y1="60" x2="200" y2="60"></line>
-            <polyline class="ma" points="0.00,41.76 4.17,41.64 8.33,41.52 12.50,41.39 16.67,41.21 20.83,41.09 25.00,40.83 29.17,40.59 33.33,40.32 37.50,40.01 41.67,39.94 45.83,39.73 50.00,39.55 54.17,39.41 58.33,39.33 62.50,39.33 66.67,39.17 70.83,39.16 75.00,39.15 79.17,39.14 83.33,39.13 87.50,39.11 91.67,39.08 95.83,39.04 100.00,38.87 104.17,38.67 108.33,38.45 112.50,38.22 116.67,37.97 120.83,37.74 125.00,37.65 129.17,37.58 133.33,37.54 137.50,37.54 141.67,37.57 145.83,37.49 150.00,37.41 154.17,37.33 158.33,37.24 162.50,37.14 166.67,37.03 170.83,37.02 175.00,37.01 179.17,36.99 183.33,36.96 187.50,36.94 191.67,36.92 195.83,36.90 200.00,36.90"></polyline>
-            <polyline class="line" points="0.00,41.76 4.17,41.52 8.33,41.27 12.50,41.01 16.67,40.51 20.83,40.45 25.00,40.26 29.17,40.06 33.33,39.62 37.50,39.18 41.67,40.07 45.83,39.18 50.00,39.18 54.17,39.18 58.33,39.17 62.50,39.16 66.67,39.15 70.83,39.14 75.00,39.12 79.17,39.11 83.33,39.08 87.50,39.06 91.67,38.98 95.83,38.90 100.00,38.06 104.17,37.93 108.33,37.79 112.50,37.65 116.67,37.51 120.83,37.51 125.00,37.51 129.17,37.51 133.33,37.57 137.50,37.62 141.67,37.67 145.83,37.03 150.00,37.03 154.17,37.03 158.33,37.03 162.50,37.03 166.67,37.03 170.83,36.99 175.00,36.94 179.17,36.90 183.33,36.90 187.50,36.90 191.67,36.90 195.83,36.90 200.00,36.90"></polyline>
+            <polyline class="ma" points="0.00,41.27 4.17,41.14 8.33,40.93 12.50,40.81 16.67,40.70 20.83,40.59 25.00,40.32 29.17,40.01 33.33,39.94 37.50,39.73 41.67,39.55 45.83,39.41 50.00,39.33 54.17,39.33 58.33,39.17 62.50,39.16 66.67,39.15 70.83,39.14 75.00,39.13 79.17,39.11 83.33,39.08 87.50,39.04 91.67,38.87 95.83,38.67 100.00,38.45 104.17,38.22 108.33,37.97 112.50,37.74 116.67,37.65 120.83,37.58 125.00,37.54 129.17,37.54 133.33,37.57 137.50,37.49 141.67,37.41 145.83,37.33 150.00,37.24 154.17,37.14 158.33,37.03 162.50,37.02 166.67,37.01 170.83,36.99 175.00,36.96 179.17,36.94 183.33,36.92 187.50,36.90 191.67,36.90 195.83,36.90 200.00,36.90"></polyline>
+            <polyline class="line" points="0.00,41.27 4.17,41.01 8.33,40.51 12.50,40.45 16.67,40.26 20.83,40.06 25.00,39.62 29.17,39.18 33.33,40.07 37.50,39.18 41.67,39.18 45.83,39.18 50.00,39.17 54.17,39.16 58.33,39.15 62.50,39.14 66.67,39.12 70.83,39.11 75.00,39.08 79.17,39.06 83.33,38.98 87.50,38.90 91.67,38.06 95.83,37.93 100.00,37.79 104.17,37.65 108.33,37.51 112.50,37.51 116.67,37.51 120.83,37.51 125.00,37.57 129.17,37.62 133.33,37.67 137.50,37.03 141.67,37.03 145.83,37.03 150.00,37.03 154.17,37.03 158.33,37.03 162.50,36.99 166.67,36.94 170.83,36.90 175.00,36.90 179.17,36.90 183.33,36.90 187.50,36.90 191.67,36.90 195.83,36.90 200.00,36.90"></polyline>
           </svg>
         </div>
         <div class="legend"><span>Index</span><span>Smoothed</span></div>
@@ -359,18 +359,18 @@
         <div class="s-title">24H Forecast Path</div>
         <div class="box">
           <svg viewBox="0 0 200 75" preserveAspectRatio="none">
-            <polyline class="f-upper" points="97.87,34.59 102.13,33.93 106.38,33.86 110.64,33.80 114.89,33.74 119.15,33.68 123.40,33.63 127.66,33.57 131.91,33.51 136.17,33.46 140.43,33.41 144.68,33.35 148.94,33.30 153.19,33.25 157.45,33.20 161.70,33.15 165.96,33.10 170.21,33.05 174.47,33.00 178.72,32.95 182.98,32.90 187.23,32.85 191.49,32.80 195.74,32.75 200.00,32.70"></polyline>
-            <polyline class="f-lower" points="97.87,34.59 102.13,35.21 106.38,35.23 110.64,35.25 114.89,35.27 119.15,35.30 123.40,35.32 127.66,35.35 131.91,35.37 136.17,35.40 140.43,35.43 144.68,35.46 148.94,35.49 153.19,35.52 157.45,35.55 161.70,35.58 165.96,35.61 170.21,35.65 174.47,35.68 178.72,35.71 182.98,35.74 187.23,35.78 191.49,35.81 195.74,35.85 200.00,35.88"></polyline>
-            <polyline class="f-actual" points="0.00,35.56 4.26,35.43 8.51,35.30 12.77,35.17 17.02,35.17 21.28,35.17 25.53,35.17 29.79,35.22 34.04,35.27 38.30,35.32 42.55,34.72 46.81,34.72 51.06,34.72 55.32,34.72 59.57,34.72 63.83,34.72 68.09,34.68 72.34,34.63 76.60,34.59 80.85,34.59 85.11,34.59 89.36,34.59 93.62,34.59 97.87,34.59"></polyline>
-            <polyline class="f-proj" points="97.87,34.59 102.13,34.57 106.38,34.55 110.64,34.53 114.89,34.51 119.15,34.49 123.40,34.47 127.66,34.46 131.91,34.44 136.17,34.43 140.43,34.42 144.68,34.41 148.94,34.39 153.19,34.38 157.45,34.37 161.70,34.36 165.96,34.35 170.21,34.35 174.47,34.34 178.72,34.33 182.98,34.32 187.23,34.31 191.49,34.31 195.74,34.30 200.00,34.29"></polyline>
+            <polyline class="f-upper" points="97.87,34.59 102.13,33.93 106.38,33.87 110.64,33.81 114.89,33.75 119.15,33.70 123.40,33.64 127.66,33.59 131.91,33.54 136.17,33.48 140.43,33.43 144.68,33.38 148.94,33.33 153.19,33.28 157.45,33.23 161.70,33.18 165.96,33.13 170.21,33.09 174.47,33.04 178.72,32.99 182.98,32.94 187.23,32.90 191.49,32.85 195.74,32.80 200.00,32.76"></polyline>
+            <polyline class="f-lower" points="97.87,34.59 102.13,35.21 106.38,35.23 110.64,35.25 114.89,35.27 119.15,35.30 123.40,35.32 127.66,35.35 131.91,35.38 136.17,35.40 140.43,35.43 144.68,35.46 148.94,35.49 153.19,35.52 157.45,35.55 161.70,35.58 165.96,35.61 170.21,35.65 174.47,35.68 178.72,35.71 182.98,35.74 187.23,35.78 191.49,35.81 195.74,35.84 200.00,35.88"></polyline>
+            <polyline class="f-actual" points="0.00,35.30 4.26,35.17 8.51,35.17 12.77,35.17 17.02,35.17 21.28,35.22 25.53,35.27 29.79,35.32 34.04,34.72 38.30,34.72 42.55,34.72 46.81,34.72 51.06,34.72 55.32,34.72 59.57,34.68 63.83,34.63 68.09,34.59 72.34,34.59 76.60,34.59 80.85,34.59 85.11,34.59 89.36,34.59 93.62,34.59 97.87,34.59"></polyline>
+            <polyline class="f-proj" points="97.87,34.59 102.13,34.57 106.38,34.55 110.64,34.53 114.89,34.51 119.15,34.50 123.40,34.48 127.66,34.47 131.91,34.46 136.17,34.44 140.43,34.43 144.68,34.42 148.94,34.41 153.19,34.40 157.45,34.39 161.70,34.38 165.96,34.37 170.21,34.37 174.47,34.36 178.72,34.35 182.98,34.34 187.23,34.34 191.49,34.33 195.74,34.32 200.00,34.32"></polyline>
           </svg>
         </div>
         <div class="f-meta">
-          <span class="f-target">Base: 54.3</span>
+          <span class="f-target">Base: 54.2</span>
           <span class="f-delta neutral">+0.4 (CLOUDY)</span>
         </div>
         <div class="f-meta-2">
-          <span>Bear 52.2 | Bull 56.4</span>
+          <span>Bear 52.2 | Bull 56.3</span>
           <span>Spread 4.2</span>
         </div>
       </div>
@@ -412,30 +412,30 @@
 <div class="wf-row">
   <div class="wf-label">Crypto</div>
   <div class="wf-track">
-    <div class="wf-bar neutral" style="width:5.7%"></div>
+    <div class="wf-bar neutral" style="width:5.0%"></div>
   </div>
-  <div class="wf-value neutral">+0.03</div>
+  <div class="wf-value neutral">+0.02</div>
 </div>
 
 
 <div class="wf-row">
   <div class="wf-label">VIX-Inv</div>
   <div class="wf-track">
-    <div class="wf-bar up" style="width:87.9%"></div>
+    <div class="wf-bar up" style="width:82.0%"></div>
   </div>
-  <div class="wf-value up">+0.44</div>
+  <div class="wf-value up">+0.41</div>
 </div>
 
         <div class="wf-total">
           <span>Total Delta</span>
-          <span class="up">+0.40</span>
+          <span class="up">+0.37</span>
         </div>
       </div>
 
       <div class="comp">
-        <div class="row"><div class="c-name">Stock Sentiment</div><svg viewBox="0 0 190 55" preserveAspectRatio="none"><polyline class="c-stock" points="0.00,28.67 3.96,28.63 7.92,28.59 11.88,28.30 15.83,28.10 19.79,27.96 23.75,27.81 27.71,27.66 31.67,27.53 35.62,27.40 39.58,28.92 43.54,27.40 47.50,27.40 51.46,27.40 55.42,27.40 59.38,27.40 63.33,27.40 67.29,27.40 71.25,27.40 75.21,27.40 79.17,27.40 83.12,27.40 87.08,27.40 91.04,27.40 95.00,26.18 98.96,26.16 102.92,26.14 106.88,26.12 110.83,26.10 114.79,26.10 118.75,26.10 122.71,26.10 126.67,26.47 130.62,26.84 134.58,27.21 138.54,26.10 142.50,26.10 146.46,26.10 150.42,26.10 154.38,26.10 158.33,26.10 162.29,26.10 166.25,26.10 170.21,26.10 174.17,26.10 178.12,26.10 182.08,26.10 186.04,26.10 190.00,26.10"></polyline></svg></div>
-        <div class="row"><div class="c-name">Crypto Sentiment</div><svg viewBox="0 0 190 55" preserveAspectRatio="none"><polyline class="c-crypto" points="0.00,49.50 3.96,49.50 7.92,49.50 11.88,49.50 15.83,49.50 19.79,49.50 23.75,49.50 27.71,49.50 31.67,48.67 35.62,47.85 39.58,47.85 43.54,47.85 47.50,47.85 51.46,47.85 55.42,47.85 59.38,47.85 63.33,47.85 67.29,47.85 71.25,47.85 75.21,47.85 79.17,47.85 83.12,47.85 87.08,47.85 91.04,47.85 95.00,47.85 98.96,47.85 102.92,47.85 106.88,47.85 110.83,47.85 114.79,47.85 118.75,47.85 122.71,47.85 126.67,47.48 130.62,47.12 134.58,46.75 138.54,46.75 142.50,46.75 146.46,46.75 150.42,46.75 154.38,46.75 158.33,46.75 162.29,46.75 166.25,46.75 170.21,46.75 174.17,46.75 178.12,46.75 182.08,46.75 186.04,46.75 190.00,46.75"></polyline></svg></div>
-        <div class="row"><div class="c-name">VIX Inverse</div><svg viewBox="0 0 190 55" preserveAspectRatio="none"><polyline class="c-vix" points="0.00,7.98 3.96,7.47 7.92,6.97 11.88,6.75 15.83,5.86 19.79,5.91 23.75,5.67 27.71,5.42 31.67,5.42 35.62,5.42 39.58,5.42 43.54,5.42 47.50,5.42 51.46,5.42 55.42,5.39 59.38,5.37 63.33,5.34 67.29,5.31 71.25,5.28 75.21,5.25 79.17,5.18 83.12,5.13 87.08,4.96 91.04,4.79 95.00,4.47 98.96,4.18 102.92,3.89 106.88,3.60 110.83,3.31 114.79,3.31 118.75,3.31 122.71,3.31 126.67,3.31 130.62,3.31 134.58,3.31 138.54,3.31 142.50,3.31 146.46,3.31 150.42,3.31 154.38,3.31 158.33,3.31 162.29,3.21 166.25,3.11 170.21,3.01 174.17,3.01 178.12,3.01 182.08,3.01 186.04,3.01 190.00,3.01"></polyline></svg></div>
+        <div class="row"><div class="c-name">Stock Sentiment</div><svg viewBox="0 0 190 55" preserveAspectRatio="none"><polyline class="c-stock" points="0.00,28.59 3.96,28.30 7.92,28.10 11.88,27.96 15.83,27.81 19.79,27.66 23.75,27.53 27.71,27.40 31.67,28.92 35.62,27.40 39.58,27.40 43.54,27.40 47.50,27.40 51.46,27.40 55.42,27.40 59.38,27.40 63.33,27.40 67.29,27.40 71.25,27.40 75.21,27.40 79.17,27.40 83.12,27.40 87.08,26.18 91.04,26.16 95.00,26.14 98.96,26.12 102.92,26.10 106.88,26.10 110.83,26.10 114.79,26.10 118.75,26.47 122.71,26.84 126.67,27.21 130.62,26.10 134.58,26.10 138.54,26.10 142.50,26.10 146.46,26.10 150.42,26.10 154.38,26.10 158.33,26.10 162.29,26.10 166.25,26.10 170.21,26.10 174.17,26.10 178.12,26.10 182.08,26.10 186.04,26.10 190.00,26.10"></polyline></svg></div>
+        <div class="row"><div class="c-name">Crypto Sentiment</div><svg viewBox="0 0 190 55" preserveAspectRatio="none"><polyline class="c-crypto" points="0.00,49.50 3.96,49.50 7.92,49.50 11.88,49.50 15.83,49.50 19.79,49.50 23.75,48.67 27.71,47.85 31.67,47.85 35.62,47.85 39.58,47.85 43.54,47.85 47.50,47.85 51.46,47.85 55.42,47.85 59.38,47.85 63.33,47.85 67.29,47.85 71.25,47.85 75.21,47.85 79.17,47.85 83.12,47.85 87.08,47.85 91.04,47.85 95.00,47.85 98.96,47.85 102.92,47.85 106.88,47.85 110.83,47.85 114.79,47.85 118.75,47.48 122.71,47.12 126.67,46.75 130.62,46.75 134.58,46.75 138.54,46.75 142.50,46.75 146.46,46.75 150.42,46.75 154.38,46.75 158.33,46.75 162.29,46.75 166.25,46.75 170.21,46.75 174.17,46.75 178.12,46.75 182.08,46.75 186.04,46.75 190.00,46.75"></polyline></svg></div>
+        <div class="row"><div class="c-name">VIX Inverse</div><svg viewBox="0 0 190 55" preserveAspectRatio="none"><polyline class="c-vix" points="0.00,6.97 3.96,6.75 7.92,5.86 11.88,5.91 15.83,5.67 19.79,5.42 23.75,5.42 27.71,5.42 31.67,5.42 35.62,5.42 39.58,5.42 43.54,5.42 47.50,5.39 51.46,5.37 55.42,5.34 59.38,5.31 63.33,5.28 67.29,5.25 71.25,5.18 75.21,5.13 79.17,4.96 83.12,4.79 87.08,4.47 91.04,4.18 95.00,3.89 98.96,3.60 102.92,3.31 106.88,3.31 110.83,3.31 114.79,3.31 118.75,3.31 122.71,3.31 126.67,3.31 130.62,3.31 134.58,3.31 138.54,3.31 142.50,3.31 146.46,3.31 150.42,3.31 154.38,3.21 158.33,3.11 162.29,3.01 166.25,3.01 170.21,3.01 174.17,3.01 178.12,3.01 182.08,3.01 186.04,3.01 190.00,3.01"></polyline></svg></div>
       </div>
 
       <section id="methodology" aria-labelledby="methodology-title">
@@ -462,23 +462,23 @@
       <div class="kpis">
         <div class="k"><div class="kl">1D Delta</div><div class="kv up">+0.8</div><div class="kn">Day-over-day mood shift</div></div>
         <div class="k"><div class="kl">7D Delta</div><div class="kv up">+7.6</div><div class="kn">Weekly regime movement</div></div>
-        <div class="k"><div class="kl">Intraday Vol</div><div class="kv up">0.44</div><div class="kn">24h standard deviation</div></div>
+        <div class="k"><div class="kl">Intraday Vol</div><div class="kv up">0.38</div><div class="kn">24h standard deviation</div></div>
         <div class="k"><div class="kl">Component Spread</div><div class="kv down">79.5</div><div class="kn">Stock/Crypto/VIX divergence</div></div>
-        <div class="k"><div class="kl">Momentum 6H</div><div class="kv neutral">+0.1</div><div class="kn">Short-horizon acceleration</div></div>
+        <div class="k"><div class="kl">Momentum 6H</div><div class="kv neutral">+0.0</div><div class="kn">Short-horizon acceleration</div></div>
       </div>
 
       <div class="kpis bt">
-        <div class="k"><div class="kl">Backtest MAE 1H</div><div class="kv">0.29</div><div class="kn">Rolling out-of-sample error</div></div>
-        <div class="k"><div class="kl">Backtest MAE 6H</div><div class="kv">1.04</div><div class="kn">Mid-horizon forecast error</div></div>
+        <div class="k"><div class="kl">Backtest MAE 1H</div><div class="kv">0.28</div><div class="kn">Rolling out-of-sample error</div></div>
+        <div class="k"><div class="kl">Backtest MAE 6H</div><div class="kv">1.03</div><div class="kn">Mid-horizon forecast error</div></div>
         <div class="k"><div class="kl">Backtest MAE 24H</div><div class="kv up">3.08</div><div class="kn">Daily horizon error</div></div>
-        <div class="k"><div class="kl">Direction Hit 24H</div><div class="kv up">67.7%</div><div class="kn">N=220 rolling windows</div></div>
+        <div class="k"><div class="kl">Direction Hit 24H</div><div class="kv up">68.2%</div><div class="kn">N=220 rolling windows</div></div>
       </div>
 
       <div class="conf">
         <div class="conf-title">Forecast Confidence Dashboard</div>
         <div class="conf-chart">
           <svg viewBox="0 0 200 55" preserveAspectRatio="none">
-            <polyline class="conf-line" points="0.00,52.39 2.53,52.27 5.06,52.58 7.59,54.25 10.13,54.19 12.66,49.93 15.19,45.31 17.72,41.55 20.25,35.36 22.78,29.08 25.32,30.83 27.85,32.46 30.38,32.39 32.91,39.85 35.44,40.32 37.97,41.34 40.51,34.59 43.04,40.77 45.57,45.46 48.10,45.67 50.63,47.68 53.16,49.84 55.70,52.99 58.23,54.43 60.76,54.02 63.29,53.67 65.82,53.17 68.35,54.65 70.89,54.37 73.42,52.28 75.95,50.11 78.48,48.15 81.01,42.06 83.54,36.34 86.08,32.10 88.61,25.36 91.14,25.36 93.67,26.21 96.20,23.75 98.73,16.58 101.27,4.00 103.80,18.44 106.33,10.27 108.86,10.54 111.39,11.76 113.92,12.94 116.46,14.39 118.99,14.57 121.52,13.64 124.05,12.76 126.58,11.87 129.11,11.79 131.65,11.29 134.18,10.49 136.71,10.28 139.24,0.00 141.77,2.07 144.30,3.43 146.84,4.64 149.37,9.46 151.90,10.90 154.43,14.17 156.96,17.63 159.49,25.31 162.03,32.35 164.56,23.35 167.09,20.57 169.62,21.53 172.15,22.39 174.68,23.32 177.22,24.17 179.75,24.96 182.28,25.02 184.81,25.02 187.34,24.98 189.87,25.81 192.41,26.44 194.94,27.73 197.47,28.99 200.00,38.91"></polyline>
+            <polyline class="conf-line" points="0.00,52.58 2.53,54.25 5.06,54.19 7.59,49.93 10.13,45.31 12.66,41.55 15.19,35.36 17.72,29.08 20.25,30.83 22.78,32.46 25.32,32.39 27.85,39.85 30.38,40.32 32.91,41.34 35.44,34.59 37.97,40.77 40.51,45.46 43.04,45.67 45.57,47.68 48.10,49.84 50.63,52.99 53.16,54.43 55.70,54.02 58.23,53.67 60.76,53.17 63.29,54.65 65.82,54.37 68.35,52.28 70.89,50.11 73.42,48.15 75.95,42.06 78.48,36.34 81.01,32.10 83.54,25.36 86.08,25.36 88.61,26.21 91.14,23.75 93.67,16.58 96.20,4.00 98.73,18.44 101.27,10.27 103.80,10.54 106.33,11.76 108.86,12.94 111.39,14.39 113.92,14.57 116.46,13.64 118.99,12.76 121.52,11.87 124.05,11.79 126.58,11.29 129.11,10.49 131.65,10.28 134.18,0.00 136.71,2.07 139.24,3.43 141.77,4.64 144.30,9.46 146.84,10.90 149.37,14.17 151.90,17.63 154.43,25.31 156.96,32.35 159.49,23.35 162.03,20.57 164.56,21.53 167.09,22.39 169.62,23.32 172.15,24.17 174.68,24.96 177.22,25.02 179.75,25.02 182.28,24.98 184.81,25.81 187.34,26.44 189.87,27.73 192.41,28.99 194.94,38.91 197.47,41.59 200.00,44.14"></polyline>
           </svg>
         </div>
         <div class="conf-grid">
@@ -488,11 +488,11 @@
           </div>
           <div class="conf-item">
             <div class="conf-l">Bias 24H</div>
-            <div class="conf-v neutral">-2.48</div>
+            <div class="conf-v neutral">-2.50</div>
           </div>
           <div class="conf-item">
             <div class="conf-l">Error Drift</div>
-            <div class="conf-v up">-1.24</div>
+            <div class="conf-v up">-1.49</div>
           </div>
         </div>
       </div>
@@ -612,14 +612,14 @@
     </div>
     <div class="asset-ma-badge below">BELOW MA</div>
   </div>
-  <div class="asset-score bearish">36.6</div>
+  <div class="asset-score neutral">40.1</div>
   <div class="asset-spark">
     <svg class="spark-svg" viewBox="0 0 120 24" preserveAspectRatio="none">
-      <polyline class="spark-line down" points="0.00,8.72 4.14,10.90 8.28,10.50 12.41,11.74 16.55,17.05 20.69,16.43 24.83,15.29 28.97,24.00 33.10,23.95 37.24,8.24 41.38,0.00 45.52,2.58 49.66,0.82 53.79,1.27 57.93,6.76 62.07,8.95 66.21,4.23 70.34,4.78 74.48,2.64 78.62,5.50 82.76,5.08 86.90,5.69 91.03,6.35 95.17,7.08 99.31,6.64 103.45,6.09 107.59,8.66 111.72,11.62 115.86,11.00 120.00,14.15" />
+      <polyline class="spark-line down" points="0.00,8.72 4.14,10.90 8.28,10.50 12.41,11.74 16.55,17.05 20.69,16.43 24.83,15.29 28.97,24.00 33.10,23.95 37.24,8.24 41.38,0.00 45.52,2.58 49.66,0.82 53.79,1.27 57.93,6.76 62.07,8.95 66.21,4.23 70.34,4.78 74.48,2.64 78.62,5.50 82.76,5.08 86.90,5.69 91.03,6.35 95.17,7.08 99.31,6.64 103.45,6.09 107.59,8.66 111.72,11.62 115.86,11.00 120.00,11.00" />
     </svg>
   </div>
   <div class="asset-meta">
-    <span>RSI: 39</span>
+    <span>RSI: 45</span>
     <span>Wt: 21.3%</span>
   </div>
 </div>
@@ -654,10 +654,10 @@
     </div>
     <div class="asset-ma-badge below">BELOW MA</div>
   </div>
-  <div class="asset-score bearish">38.8</div>
+  <div class="asset-score bearish">38.9</div>
   <div class="asset-spark">
     <svg class="spark-svg" viewBox="0 0 120 24" preserveAspectRatio="none">
-      <polyline class="spark-line down" points="0.00,0.00 4.14,3.66 8.28,7.37 12.41,8.94 16.55,14.38 20.69,14.92 24.83,17.72 28.97,24.00 33.10,22.23 37.24,17.50 41.38,18.15 45.52,14.19 49.66,14.86 53.79,19.30 57.93,18.60 62.07,23.26 66.21,23.81 70.34,20.83 74.48,20.28 78.62,21.57 82.76,19.29 86.90,19.13 91.03,22.95 95.17,19.23 99.31,16.83 103.45,15.05 107.59,18.46 111.72,18.06 115.86,15.12 120.00,15.57" />
+      <polyline class="spark-line down" points="0.00,0.00 4.14,3.66 8.28,7.37 12.41,8.94 16.55,14.38 20.69,14.92 24.83,17.72 28.97,24.00 33.10,22.23 37.24,17.50 41.38,18.15 45.52,14.19 49.66,14.86 53.79,19.30 57.93,18.60 62.07,23.26 66.21,23.81 70.34,20.83 74.48,20.28 78.62,21.57 82.76,19.29 86.90,19.13 91.03,22.95 95.17,19.23 99.31,16.83 103.45,15.05 107.59,18.46 111.72,18.06 115.86,15.12 120.00,15.55" />
     </svg>
   </div>
   <div class="asset-meta">
@@ -756,8 +756,8 @@
         <div class="bar"><div class="bull"></div><div class="neu"></div><div class="bear"></div></div>
         <div class="b-meta">
           <div>Bullish <span>4</span></div>
-          <div>Neutral <span>4</span></div>
-          <div>Bearish <span>4</span></div>
+          <div>Neutral <span>5</span></div>
+          <div>Bearish <span>3</span></div>
         </div>
       </div>
     </section>
@@ -817,7 +817,7 @@
     <div class="signal-name">Momentum 6H</div>
     <div class="signal-detail">Stable</div>
   </div>
-  <div class="signal-value neutral">+0.1</div>
+  <div class="signal-value neutral">+0.0</div>
 </div>
 
 
@@ -826,14 +826,14 @@
     <div class="signal-name">Forecast 24H</div>
     <div class="signal-detail">Driver VIX-Inv | S -0.1 C +0.0 V +0.4</div>
   </div>
-  <div class="signal-value neutral">54.3</div>
+  <div class="signal-value neutral">54.2</div>
 </div>
 
 
 <div class="signal-row">
   <div class="signal-left">
     <div class="signal-name">Forecast Spread</div>
-    <div class="signal-detail">sigma 1.00 | slope +0.12/h</div>
+    <div class="signal-detail">sigma 1.00 | slope +0.11/h</div>
   </div>
   <div class="signal-value up">4.2</div>
 </div>
@@ -842,7 +842,7 @@
 <div class="signal-row">
   <div class="signal-left">
     <div class="signal-name">Backtest 24H</div>
-    <div class="signal-detail">RMSE 4.16 | Hit 67.7% | N 220</div>
+    <div class="signal-detail">RMSE 4.16 | Hit 68.2% | N 220</div>
   </div>
   <div class="signal-value up">3.08</div>
 </div>
@@ -853,7 +853,7 @@
     <div class="signal-name">Intraday Vol</div>
     <div class="signal-detail">Calm</div>
   </div>
-  <div class="signal-value up">0.44</div>
+  <div class="signal-value up">0.38</div>
 </div>
 
 
@@ -869,9 +869,9 @@
 <div class="signal-row">
   <div class="signal-left">
     <div class="signal-name">Market Breadth</div>
-    <div class="signal-detail">Bull 4 | Neutral 4 | Bear 4</div>
+    <div class="signal-detail">Bull 4 | Neutral 5 | Bear 3</div>
   </div>
-  <div class="signal-value neutral">+0.0</div>
+  <div class="signal-value neutral">+8.3</div>
 </div>
 </div>
 
@@ -961,7 +961,7 @@
       <div class="freshness" aria-live="polite">
         <span><strong>Freshness:</strong> Latest published reading</span>
         <span>Updates approximately every 50 minutes</span>
-        <time datetime="2026-12-25T15:01:50.371030Z">2026-12-25 15:01 UTC</time>
+        <time datetime="2026-12-25T17:24:48.075749Z">2026-12-25 17:24 UTC</time>
       </div>
     </footer>
   </main>
